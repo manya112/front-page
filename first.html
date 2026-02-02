@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Refined Front Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0b1020;color:white;overflow-x:hidden}
+
+/* HEADER */
+header{
+  position:fixed;top:0;width:100%;z-index:1000;
+  padding:16px 60px;
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(11,16,32,0.75);
+  backdrop-filter:blur(14px);
+}
+header h2{color:#60a5fa}
+nav a{margin:0 14px;color:white;text-decoration:none;opacity:.8}
+nav a:hover{opacity:1;color:#60a5fa}
+
+/* HERO */
+.hero{
+  height:100vh;
+  padding:0 70px;
+  background:
+    radial-gradient(circle at 20% 20%,#1e3a8a55,transparent 40%),
+    linear-gradient(135deg,#020617,#020617cc),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f") center/cover;
+  display:flex;align-items:center;
+}
+.hero-content{max-width:620px}
+.hero h1{font-size:4rem;line-height:1.1}
+.hero p{margin:20px 0;font-size:1.15rem;opacity:.9}
+.hero button{
+  padding:14px 36px;margin-right:12px;
+  border:none;border-radius:40px;
+  background:#60a5fa;color:#020617;
+  font-size:1rem;cursor:pointer;
+}
+
+/* SECTIONS – FIXED SPACING */
+section{
+  padding:80px 70px;
+}
+
+/* ABOUT */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.about img{
+  width:100%;
+  border-radius:26px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6);
+}
+.about .text{
+  background:rgba(255,255,255,.05);
+  padding:45px;
+  border-radius:26px;
+  backdrop-filter:blur(12px);
+}
+.about h2{color:#60a5fa;margin-bottom:16px}
+
+/* SHOWCASE */
+.showcase{padding:50px 0;overflow:hidden}
+.track{
+  display:flex;gap:24px;
+  animation:scroll 22s linear infinite;
+}
+.track img{
+  width:300px;height:200px;
+  border-radius:20px;
+  object-fit:cover;
+}
+@keyframes scroll{
+  0%{transform:translateX(0)}
+  100%{transform:translateX(-50%)}
+}
+
+/* FEATURES */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:30px;
+}
+.card{
+  padding:36px;
+  border-radius:24px;
+  background:#020617;
+  border:1px solid rgba(255,255,255,.08);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 30px 60px rgba(96,165,250,.35);
+}
+
+/* STATS */
+.stats{
+  padding:60px 0;
+  display:flex;
+  justify-content:space-around;
+  background:#020617;
+}
+.stats h3{font-size:2.6rem;color:#60a5fa}
+
+/* CTA */
+.cta{
+  padding:90px 70px;
+  background:
+    linear-gradient(135deg,#000000cc,#000000ee),
+    url("https://images.unsplash.com/photo-1553877522-43269d4ea984") center/cover;
+  text-align:center;
+}
+.cta h2{font-size:3rem;margin-bottom:20px}
+
+/* FOOTER */
+footer{
+  padding:60px 70px;
+  background:#020617;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:50px;
+}
+footer h3{color:#60a5fa;margin-bottom:12px}
+footer p,footer a{opacity:.7;color:white;font-size:.9rem;text-decoration:none}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(40px);transition:.8s}
+.reveal.active{opacity:1;transform:translateY(0)}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>TechNova</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Work</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Design That Feels Alive</h1>
+    <p>Premium visuals with smooth motion and strong storytelling.</p>
+    <button>Get Started</button>
+    <button style="background:transparent;color:white;border:1px solid #60a5fa">View Work</button>
+  </div>
+</div>
+
+<section class="about reveal">
+  <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+  <div class="text">
+    <h2>About Us</h2>
+    <p>We design immersive, scroll-driven websites that look polished and feel natural.</p>
+  </div>
+</section>
+
+<section class="showcase reveal">
+  <div class="track">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="features">
+    <div class="card">⚡ Smooth Performance</div>
+    <div class="card">🎨 Visual Hierarchy</div>
+    <div class="card">📱 Responsive Layout</div>
+    <div class="card">🚀 Modern Animations</div>
+  </div>
+</section>
+
+<section class="stats reveal">
+  <div><h3>500+</h3><p>Projects</p></div>
+  <div><h3>300+</h3><p>Clients</p></div>
+  <div><h3>99%</h3><p>Satisfaction</p></div>
+</section>
+
+<section class="cta reveal">
+  <h2>Let’s Build Something Impactful</h2>
+  <button>Start Now</button>
+</section>
+
+<footer class="reveal">
+  <div>
+    <h3>TechNova</h3>
+    <p>Design-first digital experiences.</p>
+  </div>
+  <div>
+    <h3>Links</h3>
+    <a href="#">Home</a><br><a href="#">About</a><br><a href="#">Work</a>
+  </div>
+  <div>
+    <h3>Contact</h3>
+    <p>hello@technova.com</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll(".reveal").forEach(el=>{
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) e.target.classList.add("active");
+    });
+  },{threshold:.15});
+  obs.observe(el);
+});
+</script>
+
+</body>
+</html>
